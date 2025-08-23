@@ -42,7 +42,7 @@ console.log(ast.evaluate({ A: 1, B: 0, C: 1 })); // Outputs: 0
 | Symbol | Name      | Example      |
 |--------|-----------|--------------|
 | &      | AND       | A & B        |
-| |      | OR        | A | B        |
+| \|      | OR        | A | B        |
 | ^      | XOR       | A ^ B        |
 | #      | NAND      | A # B        |
 | $      | NOR       | A $ B        |
