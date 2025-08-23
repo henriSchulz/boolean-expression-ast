@@ -4,6 +4,7 @@
   "description": "A library for working with boolean expression ASTs.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "repository": "https://github.com/henriSchulz/boolean-expression-ast.git",
   "scripts": {
     "start": "ts-node src/index.ts",
     "build": "tsc",
