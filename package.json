@@ -1,0 +1,24 @@
+{
+  "name": "boolean-expression-ast",
+  "version": "1.0.0",
+  "description": "A library for working with boolean expression ASTs.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "boolean",
+    "expression",
+    "ast",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5"
+  }
+}
